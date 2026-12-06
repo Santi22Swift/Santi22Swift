@@ -15,6 +15,7 @@ I'm a developer from Colombia passionate about software development, technology 
 - 💻 Building solutions through programming.
 - 🎓 Studying Computer Engineering.
 - 🧠 Interested in problem-solving and software development.
+- 🎬 A fan of movies, video games, and books.
 
 ## 💻 Languages
 
